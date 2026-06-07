@@ -1,0 +1,19 @@
+{
+  "name": "vitepress-blog-starter",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.20.4"
+  },
+  "scripts": {
+    "sync:posts": "node ./scripts/sync-posts.mjs",
+    "docs:dev": "npm run sync:posts && vitepress dev docs",
+    "docs:build": "npm run sync:posts && vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "vitepress": "1.6.4",
+    "vue": "^3.5.13"
+  }
+}
