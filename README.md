@@ -22,6 +22,3 @@ npm run docs:dev
 # 构建静态站点
 npm run docs:build
 ```
-
----
-*持续记录，持续思考，持续实践。*
